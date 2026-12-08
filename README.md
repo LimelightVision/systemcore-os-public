@@ -8,16 +8,58 @@ NEW IMAGES MUST BE FLASHED WITH HARDWARE MANAGER VERSION 2.0.7 OR THE WEB-BASED 
 * Beta builds are for Beta Hardware. Beta Hardware units have configuration buttons.
 * Alpha builds are for the original Alpha Hardware.
 
-## ALPHA 19 & BETA 19
+## 2027.1.0
+
+### Packages
+* AdvantageScopeLite: 2027.0.0 Alpha 6 -> 2027.0.0 Beta 1
+* Blocks: 0.8 -> 0.9
+
+### Versioning
+* Year.Major.Minor, Year.Major should match for image, WPILib and the DS
+
+### Kernel
+* Update to 6.12.121 for RT performance improvements
+* Backport `807e0d187da4` from 6.18
+* Backport `ba16ad3c8769` from 7.3
+* Added "sctp: Track runs of contiguous fragments in reassembly" by Austin Schuh
+
+### DS
+* The NI DS is no longer supported.
+
+### CAN Bus
+* CAN frame timestamps now come from the controller in the system clock time base
+
+| Software | Drift vs. System Clock | Timestamp Error |
+|---|---|---|
+| Stock Linux driver | 13.5 ppm (0.8 ms per minute, 49 ms per hour) | NA |
+| Baseline Systemcore (Releases 1 - 18) | None | 0.24 ms late on average, up to 1.5 ms late |
+| 2027.1.0 | None | 2 us typical, 8 us worst in test with 80% util on both s0 and s1 |
+
+* Change "Admin Down" to "Configuring" in CAN Bus card
+* MRCLib API wrapper for CAN Bus configuration
 
 ### USB 3 Camera Support
 * Support and default calibration for USB3.0 Thrifty Cam
 * Add USB Link speed check. ThriftyCam exposes YUYV (USB 3 only) and MJPEG Modes.
 
-### CAN Bus
+### Vision
+* AprilTag Corner accuracy improvement
+* Add `cnoise` (corner noise), `cnoise_n` (number of frames incorporated into measurement) and `tiltsig` (tilt uncertainty)
 
-* Change "Admin Down" to "Configuring" in CAN Bus card
-* 
+### Disk IO
+* Max time before written data is flushed: 30s -> 1s
+* flusher wake interval: 5s -> .5s
+* Journal commit interval: 5s -> 1s
+
+### UI
+* Double click robot log window header to maximize
+* IPK Restart button becomes start button if service is stopped
+
+
+### Motioncore 0.8.0 (Motioncore will auto update over CAN Bus as long as 0.7.0 or later has been manually installed)
+* Various optimizations mitigate RX overflows on device ports
+* Shorted banks auto-restart with backoff
+* Error reporting improvements
 
 ## [ALPHA 18](https://github.com/LimelightVision/systemcore-os-public/releases/tag/limelightosr-2027.0.0-alpha18-422) and [BETA 18](https://github.com/LimelightVision/systemcore-os-public/releases/tag/limelightosr-2027.0.0-beta18-252)
 
