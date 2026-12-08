@@ -46,6 +46,9 @@ NEW IMAGES MUST BE FLASHED WITH HARDWARE MANAGER VERSION 2.0.7 OR THE WEB-BASED 
 * AprilTag Corner accuracy improvement
 * Add `cnoise` (corner noise), `cnoise_n` (number of frames incorporated into measurement) and `tiltsig` (tilt uncertainty)
 
+### IMU
+* IMU fused yaw accuracy improvement
+
 ### Disk IO
 * Max time before written data is flushed: 30s -> 1s
 * flusher wake interval: 5s -> .5s
