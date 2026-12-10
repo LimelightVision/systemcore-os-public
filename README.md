@@ -27,7 +27,7 @@ NEW IMAGES MUST BE FLASHED WITH HARDWARE MANAGER VERSION 2.0.7 OR THE WEB-BASED 
 * The NI DS is no longer supported.
 
 ### CAN Bus
-* CAN frame timestamps now come from the controller in the system clock time base
+* CAN frame timestamps now come from the controllers in the system clock time base
 
 | Software | Drift vs. System Clock | Timestamp Error |
 |---|---|---|
