@@ -8,7 +8,7 @@ NEW IMAGES MUST BE FLASHED WITH HARDWARE MANAGER VERSION 2.0.7 OR THE WEB-BASED 
 * Beta builds are for Beta Hardware. Beta Hardware units have configuration buttons.
 * Alpha builds are for the original Alpha Hardware.
 
-## 2027.1.0
+## 2027.1.0 for [Official Units and Beta Units](https://github.com/LimelightVision/systemcore-os-public/releases/tag/limelightosr-2027.1.0-beta-release-271), [Alpha Units](https://github.com/LimelightVision/systemcore-os-public/releases/tag/limelightosr-2027.1.0-alpha-441)
 
 ### Packages
 * AdvantageScopeLite: 2027.0.0 Alpha 6 -> 2027.0.0 Beta 1
